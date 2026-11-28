@@ -9,3 +9,6 @@ def divide(a,b):
 
 def test(a,b):
     return a+b*a
+
+def pow(a,b)
+    return a**b
